@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Página Semântica</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            /* Fundo rosa claro */
+            margin: 0;
+        }
+
+        /* ID */
+        #titulo {
+            color: #c2185b;
+            text-align: center;
+        }
+
+        header {
+            background-color: #f8bbd0;
+            padding: 20px;
+        }
+
+        /* Classe */
+        .caixa {
+            background-color: white;
+            border: 2px solid #ec407a;
+            padding: 15px;
+            /* Box Model */
+            margin: 20px;
+            /* Box Model */
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #c2185b;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .formulario {
+            text-align: center;
+        }
+
+        select {
+            padding: 5px;
+            border-radius: 5px;
+            border: 1px solid #ec407a;
+        }
+
+        button {
+            background-color: #ec407a;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #c2185b;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1 id="titulo">Página HTML Semântica</h1>
+    </header>
+
+    <main>
+        <section class="caixa">
+            <h2>Atividade desenvolvida para a matéria de Front End </h2>
+            <p>
+                Sou a aluna Kelly Cassiane Godk e esta página de site usa <strong>HTML semântico</strong>,
+                <strong>classe</strong>, <strong>ID</strong>, <strong>cores</strong>
+                e o <strong>Box Model</strong>.
+            </p>
+        </section>
+    </main>
+    <div class="formulario">
+        <label for="opcao">Gatinhos são fofos?</label><br><br>
+
+        <select id="opcao">
+            <option>Sim</option>
+            <option>Com certeza</option>
+        </select>
+
+        <button>Ok</button>
+        <br><br>
+    </div>
+
+    <footer>
+        <p>Atividade desenvolvida para a aula do Professor Flores!</p>
+    </footer>
+
+</body>
+
+</html>
